@@ -16,7 +16,7 @@ console.log(path);
               <p className="text-white text-[20px] ">Game Reviews</p>
             </div>
             <div>
-              <ul className="flex text-white gap-4 font-normal text-[12px]">
+              <ul className="flex flex-col md:flex-row text-white gap-4 font-normal text-[12px]">
                 <li className={`hover:text-[#09c] transition-all cursor-pointer ${path=="/" ? "active" : ""} `}><Link href={`/`}>MMORPG</Link></li>
                 <li className={`hover:text-[#09c] transition-all cursor-pointer ${path=="/shooter" ? "active" : ""} `}><Link href={`/shooter`}>SHOOTER</Link></li>
                 <li className={`hover:text-[#09c] transition-all cursor-pointer ${path=="/sailing" ? "active" : ""} `}><Link href={`/sailing`}>SAILING</Link></li>
